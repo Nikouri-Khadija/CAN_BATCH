@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<entries>
+    <spectatorEntry>
+        <spectatorId>SPEC001</spectatorId>
+        <matchId>MATCH001</matchId>
+        <entryTime>2025-01-15T14:30:00</entryTime>
+        <gate>A1</gate>
+        <ticketNumber>TKT001</ticketNumber>
+        <tribune>Nord</tribune>
+        <bloc>B1</bloc>
+        <rang>5</rang>
+        <siege>12</siege>
+    </spectatorEntry>
+    <spectatorEntry>
+        <spectatorId>SPEC002</spectatorId>
+        <matchId>MATCH001</matchId>
+        <entryTime>2025-01-15T14:35:00</entryTime>
+        <gate>B2</gate>
+        <ticketNumber>TKT002</ticketNumber>
+        <tribune>Sud</tribune>
+        <bloc>A2</bloc>
+        <rang>10</rang>
+        <siege>8</siege>
+    </spectatorEntry>
+    <spectatorEntry>
+        <spectatorId>SPEC003</spectatorId>
+        <matchId>MATCH002</matchId>
+        <entryTime>2025-01-16T16:20:00</entryTime>
+        <gate>A1</gate>
+        <ticketNumber>TKT003</ticketNumber>
+        <tribune>Est</tribune>
+        <bloc>C1</bloc>
+        <rang>3</rang>
+        <siege>15</siege>
+    </spectatorEntry>
+</entries>
